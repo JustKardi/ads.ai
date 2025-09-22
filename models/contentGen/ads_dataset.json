@@ -1,0 +1,2002 @@
+[
+  {
+    "input": "Product: Camera Price: $1072.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: HyperCore\nBody: A dark, edgy camera from HyperCore for only $1072.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $1370.99 Style: Colorful, Fun",
+    "output": "Header: Unleash the Game\nCompany: HomeHaven\nBody: A colorful, fun smartwatch from HomeHaven for only $1370.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $675.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Step Into Comfort\nCompany: VisionMax\nBody: A eco-friendly, adventurous smartwatch from VisionMax for only $675.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Smart TV Price: $336.99 Style: Sporty, Energetic",
+    "output": "Header: Capture Life\nCompany: TechNova\nBody: A sporty, energetic smart tv from TechNova for only $336.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $267.99 Style: Modern, Minimalist",
+    "output": "Header: Hear Every Detail\nCompany: SprintX\nBody: A modern, minimalist coffee maker from SprintX for only $267.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $521.99 Style: Futuristic, Bold",
+    "output": "Header: Brew Perfection\nCompany: HyperCore\nBody: A futuristic, bold coffee maker from HyperCore for only $521.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Camera Price: $1385.99 Style: Modern, Minimalist",
+    "output": "Header: Brew Perfection\nCompany: HyperCore\nBody: A modern, minimalist camera from HyperCore for only $1385.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $684.99 Style: Modern, Minimalist",
+    "output": "Header: Blend in Style\nCompany: SoundSphere\nBody: A modern, minimalist gaming laptop from SoundSphere for only $684.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Camera Price: $83.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Capture Life\nCompany: HyperCore\nBody: A eco-friendly, adventurous camera from HyperCore for only $83.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1280.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: HotBrew\nBody: A modern, minimalist electric kettle from HotBrew for only $1280.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Headphones Price: $464.99 Style: Dark, Edgy",
+    "output": "Header: Ride the Future\nCompany: NovaTech\nBody: A dark, edgy headphones from NovaTech for only $464.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1455.99 Style: Futuristic, Bold",
+    "output": "Header: Power in Your Pocket\nCompany: GreenRide\nBody: A futuristic, bold gaming laptop from GreenRide for only $1455.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $30.99 Style: Sleek, Professional",
+    "output": "Header: Time, Smarter\nCompany: HomeHaven\nBody: A sleek, professional electric kettle from HomeHaven for only $30.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Sofa Price: $1034.99 Style: Cozy, Modern",
+    "output": "Header: Brew Perfection\nCompany: GreenRide\nBody: A cozy, modern sofa from GreenRide for only $1034.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Camera Price: $1473.99 Style: Colorful, Fun",
+    "output": "Header: Ride the Future\nCompany: NovaTech\nBody: A colorful, fun camera from NovaTech for only $1473.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $728.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Step Into Comfort\nCompany: BrewEase\nBody: A eco-friendly, adventurous smartwatch from BrewEase for only $728.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1237.99 Style: Modern, Minimalist",
+    "output": "Header: Track Every Step\nCompany: HotBrew\nBody: A modern, minimalist coffee maker from HotBrew for only $1237.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Camera Price: $1162.99 Style: Sporty, Energetic",
+    "output": "Header: Power in Your Pocket\nCompany: HomeHaven\nBody: A sporty, energetic camera from HomeHaven for only $1162.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Blender Price: $1010.99 Style: Colorful, Fun",
+    "output": "Header: Power in Your Pocket\nCompany: HomeHaven\nBody: A colorful, fun blender from HomeHaven for only $1010.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Blender Price: $392.99 Style: Sleek, Professional",
+    "output": "Header: Brew Perfection\nCompany: FitPulse\nBody: A sleek, professional blender from FitPulse for only $392.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $496.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: BrewEase\nBody: A modern, minimalist fitness tracker from BrewEase for only $496.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $350.99 Style: Dark, Edgy",
+    "output": "Header: Capture Life\nCompany: BrewEase\nBody: A dark, edgy fitness tracker from BrewEase for only $350.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Electric Bike Price: $1229.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Track Every Step\nCompany: BrewEase\nBody: A eco-friendly, adventurous electric bike from BrewEase for only $1229.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $314.99 Style: Sleek, Professional",
+    "output": "Header: Comfort That Lasts\nCompany: FitPulse\nBody: A sleek, professional smartwatch from FitPulse for only $314.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Headphones Price: $466.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: BrewEase\nBody: A sleek, professional headphones from BrewEase for only $466.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $1365.99 Style: Dark, Edgy",
+    "output": "Header: Capture Life\nCompany: SprintX\nBody: A dark, edgy electric bike from SprintX for only $1365.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Headphones Price: $1343.99 Style: Sleek, Professional",
+    "output": "Header: Capture Life\nCompany: SprintX\nBody: A sleek, professional headphones from SprintX for only $1343.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $935.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Step Into Comfort\nCompany: VisionMax\nBody: A eco-friendly, adventurous smart tv from VisionMax for only $935.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $221.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: VisionMax\nBody: A sleek, professional gaming laptop from VisionMax for only $221.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1474.99 Style: Sporty, Energetic",
+    "output": "Header: Cinema at Home\nCompany: VisionMax\nBody: A sporty, energetic running shoes from VisionMax for only $1474.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $443.99 Style: Dark, Edgy",
+    "output": "Header: Step Into Comfort\nCompany: HyperCore\nBody: A dark, edgy electric bike from HyperCore for only $443.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1329.99 Style: Sleek, Professional",
+    "output": "Header: Hear Every Detail\nCompany: HotBrew\nBody: A sleek, professional headphones from HotBrew for only $1329.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Sofa Price: $978.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: HotBrew\nBody: A sleek, professional sofa from HotBrew for only $978.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smartphone Price: $456.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Brew Perfection\nCompany: HotBrew\nBody: A eco-friendly, adventurous smartphone from HotBrew for only $456.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $138.99 Style: Dark, Edgy",
+    "output": "Header: Hear Every Detail\nCompany: SoundSphere\nBody: A dark, edgy smartphone from SoundSphere for only $138.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $128.99 Style: Futuristic, Bold",
+    "output": "Header: Brew Perfection\nCompany: GreenRide\nBody: A futuristic, bold gaming laptop from GreenRide for only $128.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Headphones Price: $691.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: NovaTech\nBody: A modern, minimalist headphones from NovaTech for only $691.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Camera Price: $1113.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: SoundSphere\nBody: A cozy, modern camera from SoundSphere for only $1113.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $384.99 Style: Futuristic, Bold",
+    "output": "Header: Step Into Comfort\nCompany: HotBrew\nBody: A futuristic, bold electric bike from HotBrew for only $384.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $529.99 Style: Modern, Minimalist",
+    "output": "Header: Time, Smarter\nCompany: GreenRide\nBody: A modern, minimalist electric kettle from GreenRide for only $529.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1383.99 Style: Sporty, Energetic",
+    "output": "Header: Unleash the Game\nCompany: BrewEase\nBody: A sporty, energetic fitness tracker from BrewEase for only $1383.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smart TV Price: $228.99 Style: Futuristic, Bold",
+    "output": "Header: Ride the Future\nCompany: HyperCore\nBody: A futuristic, bold smart tv from HyperCore for only $228.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $943.99 Style: Sporty, Energetic",
+    "output": "Header: Comfort That Lasts\nCompany: VisionMax\nBody: A sporty, energetic smartwatch from VisionMax for only $943.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1108.99 Style: Sporty, Energetic",
+    "output": "Header: Brew Perfection\nCompany: VisionMax\nBody: A sporty, energetic gaming laptop from VisionMax for only $1108.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $875.99 Style: Sleek, Professional",
+    "output": "Header: Unleash the Game\nCompany: FitPulse\nBody: A sleek, professional gaming laptop from FitPulse for only $875.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Smartwatch Price: $803.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: TechNova\nBody: A modern, minimalist smartwatch from TechNova for only $803.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Camera Price: $1086.99 Style: Futuristic, Bold",
+    "output": "Header: Step Into Comfort\nCompany: NovaTech\nBody: A futuristic, bold camera from NovaTech for only $1086.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $29.99 Style: Cozy, Modern",
+    "output": "Header: Cinema at Home\nCompany: VisionMax\nBody: A cozy, modern smart tv from VisionMax for only $29.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $924.99 Style: Futuristic, Bold",
+    "output": "Header: Power in Your Pocket\nCompany: SprintX\nBody: A futuristic, bold electric kettle from SprintX for only $924.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $1338.99 Style: Futuristic, Bold",
+    "output": "Header: Time, Smarter\nCompany: SoundSphere\nBody: A futuristic, bold smart tv from SoundSphere for only $1338.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Running Shoes Price: $802.99 Style: Futuristic, Bold",
+    "output": "Header: Brew Perfection\nCompany: HyperCore\nBody: A futuristic, bold running shoes from HyperCore for only $802.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $531.99 Style: Colorful, Fun",
+    "output": "Header: Step Into Comfort\nCompany: SoundSphere\nBody: A colorful, fun running shoes from SoundSphere for only $531.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1104.99 Style: Sporty, Energetic",
+    "output": "Header: Hear Every Detail\nCompany: FitPulse\nBody: A sporty, energetic coffee maker from FitPulse for only $1104.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Smartwatch Price: $940.99 Style: Sleek, Professional",
+    "output": "Header: Ride the Future\nCompany: HotBrew\nBody: A sleek, professional smartwatch from HotBrew for only $940.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $660.99 Style: Colorful, Fun",
+    "output": "Header: Blend in Style\nCompany: VisionMax\nBody: A colorful, fun electric kettle from VisionMax for only $660.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $588.99 Style: Colorful, Fun",
+    "output": "Header: Cinema at Home\nCompany: TechNova\nBody: A colorful, fun coffee maker from TechNova for only $588.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $1067.99 Style: Modern, Minimalist",
+    "output": "Header: Step Into Comfort\nCompany: VisionMax\nBody: A modern, minimalist electric bike from VisionMax for only $1067.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $642.99 Style: Modern, Minimalist",
+    "output": "Header: Power in Your Pocket\nCompany: TechNova\nBody: A modern, minimalist coffee maker from TechNova for only $642.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $29.99 Style: Cozy, Modern",
+    "output": "Header: Brew Perfection\nCompany: HomeHaven\nBody: A cozy, modern coffee maker from HomeHaven for only $29.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $579.99 Style: Sporty, Energetic",
+    "output": "Header: Comfort That Lasts\nCompany: NovaTech\nBody: A sporty, energetic electric bike from NovaTech for only $579.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Sofa Price: $813.99 Style: Futuristic, Bold",
+    "output": "Header: Capture Life\nCompany: HyperCore\nBody: A futuristic, bold sofa from HyperCore for only $813.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $559.99 Style: Modern, Minimalist",
+    "output": "Header: Ride the Future\nCompany: SoundSphere\nBody: A modern, minimalist gaming laptop from SoundSphere for only $559.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Electric Bike Price: $932.99 Style: Cozy, Modern",
+    "output": "Header: Ride the Future\nCompany: TechNova\nBody: A cozy, modern electric bike from TechNova for only $932.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $994.99 Style: Cozy, Modern",
+    "output": "Header: Brew Perfection\nCompany: FitPulse\nBody: A cozy, modern coffee maker from FitPulse for only $994.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $764.99 Style: Cozy, Modern",
+    "output": "Header: Blend in Style\nCompany: FitPulse\nBody: A cozy, modern electric bike from FitPulse for only $764.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $803.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Cinema at Home\nCompany: HomeHaven\nBody: A eco-friendly, adventurous running shoes from HomeHaven for only $803.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Headphones Price: $1278.99 Style: Futuristic, Bold",
+    "output": "Header: Track Every Step\nCompany: GreenRide\nBody: A futuristic, bold headphones from GreenRide for only $1278.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Headphones Price: $1383.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Capture Life\nCompany: BrewEase\nBody: A eco-friendly, adventurous headphones from BrewEase for only $1383.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $1205.99 Style: Sporty, Energetic",
+    "output": "Header: Hear Every Detail\nCompany: FitPulse\nBody: A sporty, energetic smart tv from FitPulse for only $1205.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Sofa Price: $1319.99 Style: Cozy, Modern",
+    "output": "Header: Cinema at Home\nCompany: TechNova\nBody: A cozy, modern sofa from TechNova for only $1319.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Headphones Price: $1239.99 Style: Modern, Minimalist",
+    "output": "Header: Capture Life\nCompany: HotBrew\nBody: A modern, minimalist headphones from HotBrew for only $1239.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Smartphone Price: $500.99 Style: Colorful, Fun",
+    "output": "Header: Brew Perfection\nCompany: HyperCore\nBody: A colorful, fun smartphone from HyperCore for only $500.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Blender Price: $282.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: GreenRide\nBody: A sleek, professional blender from GreenRide for only $282.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $983.99 Style: Sporty, Energetic",
+    "output": "Header: Power in Your Pocket\nCompany: NovaTech\nBody: A sporty, energetic electric kettle from NovaTech for only $983.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $433.99 Style: Colorful, Fun",
+    "output": "Header: Hear Every Detail\nCompany: VisionMax\nBody: A colorful, fun running shoes from VisionMax for only $433.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Smartwatch Price: $217.99 Style: Dark, Edgy",
+    "output": "Header: Comfort That Lasts\nCompany: SoundSphere\nBody: A dark, edgy smartwatch from SoundSphere for only $217.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Running Shoes Price: $742.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: HotBrew\nBody: A sleek, professional running shoes from HotBrew for only $742.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Camera Price: $1447.99 Style: Dark, Edgy",
+    "output": "Header: Blend in Style\nCompany: ElectroLux\nBody: A dark, edgy camera from ElectroLux for only $1447.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $492.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: ElectroLux\nBody: A cozy, modern fitness tracker from ElectroLux for only $492.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Sofa Price: $397.99 Style: Sleek, Professional",
+    "output": "Header: Comfort That Lasts\nCompany: FitPulse\nBody: A sleek, professional sofa from FitPulse for only $397.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Sofa Price: $202.99 Style: Sporty, Energetic",
+    "output": "Header: Capture Life\nCompany: GreenRide\nBody: A sporty, energetic sofa from GreenRide for only $202.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $790.99 Style: Dark, Edgy",
+    "output": "Header: Cinema at Home\nCompany: SoundSphere\nBody: A dark, edgy fitness tracker from SoundSphere for only $790.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $235.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: VisionMax\nBody: A modern, minimalist smart tv from VisionMax for only $235.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $1370.99 Style: Sporty, Energetic",
+    "output": "Header: Track Every Step\nCompany: HotBrew\nBody: A sporty, energetic smartwatch from HotBrew for only $1370.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Sofa Price: $554.99 Style: Sleek, Professional",
+    "output": "Header: Blend in Style\nCompany: HotBrew\nBody: A sleek, professional sofa from HotBrew for only $554.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $125.99 Style: Cozy, Modern",
+    "output": "Header: Hear Every Detail\nCompany: ElectroLux\nBody: A cozy, modern coffee maker from ElectroLux for only $125.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Camera Price: $763.99 Style: Colorful, Fun",
+    "output": "Header: Hear Every Detail\nCompany: TechNova\nBody: A colorful, fun camera from TechNova for only $763.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $504.99 Style: Sleek, Professional",
+    "output": "Header: Hear Every Detail\nCompany: BrewEase\nBody: A sleek, professional running shoes from BrewEase for only $504.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1146.99 Style: Cozy, Modern",
+    "output": "Header: Power in Your Pocket\nCompany: FitPulse\nBody: A cozy, modern running shoes from FitPulse for only $1146.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $802.99 Style: Dark, Edgy",
+    "output": "Header: Step Into Comfort\nCompany: FitPulse\nBody: A dark, edgy running shoes from FitPulse for only $802.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $55.99 Style: Cozy, Modern",
+    "output": "Header: Unleash the Game\nCompany: GreenRide\nBody: A cozy, modern fitness tracker from GreenRide for only $55.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1463.99 Style: Dark, Edgy",
+    "output": "Header: Time, Smarter\nCompany: NovaTech\nBody: A dark, edgy fitness tracker from NovaTech for only $1463.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $818.99 Style: Modern, Minimalist",
+    "output": "Header: Hear Every Detail\nCompany: VisionMax\nBody: A modern, minimalist running shoes from VisionMax for only $818.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $39.99 Style: Dark, Edgy",
+    "output": "Header: Capture Life\nCompany: TechNova\nBody: A dark, edgy coffee maker from TechNova for only $39.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $1371.99 Style: Sporty, Energetic",
+    "output": "Header: Unleash the Game\nCompany: FitPulse\nBody: A sporty, energetic smart tv from FitPulse for only $1371.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1105.99 Style: Sleek, Professional",
+    "output": "Header: Unleash the Game\nCompany: ElectroLux\nBody: A sleek, professional electric kettle from ElectroLux for only $1105.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1316.99 Style: Dark, Edgy",
+    "output": "Header: Blend in Style\nCompany: ElectroLux\nBody: A dark, edgy fitness tracker from ElectroLux for only $1316.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1013.99 Style: Dark, Edgy",
+    "output": "Header: Track Every Step\nCompany: BrewEase\nBody: A dark, edgy fitness tracker from BrewEase for only $1013.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1107.99 Style: Sporty, Energetic",
+    "output": "Header: Unleash the Game\nCompany: HotBrew\nBody: A sporty, energetic gaming laptop from HotBrew for only $1107.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Blender Price: $1069.99 Style: Futuristic, Bold",
+    "output": "Header: Power in Your Pocket\nCompany: TechNova\nBody: A futuristic, bold blender from TechNova for only $1069.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $845.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: TechNova\nBody: A dark, edgy electric kettle from TechNova for only $845.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $991.99 Style: Dark, Edgy",
+    "output": "Header: Ride the Future\nCompany: HomeHaven\nBody: A dark, edgy gaming laptop from HomeHaven for only $991.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $526.99 Style: Futuristic, Bold",
+    "output": "Header: Hear Every Detail\nCompany: SprintX\nBody: A futuristic, bold fitness tracker from SprintX for only $526.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $696.99 Style: Futuristic, Bold",
+    "output": "Header: Power in Your Pocket\nCompany: NovaTech\nBody: A futuristic, bold electric kettle from NovaTech for only $696.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Smartphone Price: $864.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Comfort That Lasts\nCompany: NovaTech\nBody: A eco-friendly, adventurous smartphone from NovaTech for only $864.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $816.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: SprintX\nBody: A cozy, modern smart tv from SprintX for only $816.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $962.99 Style: Dark, Edgy",
+    "output": "Header: Step Into Comfort\nCompany: GreenRide\nBody: A dark, edgy fitness tracker from GreenRide for only $962.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $670.99 Style: Modern, Minimalist",
+    "output": "Header: Blend in Style\nCompany: VisionMax\nBody: A modern, minimalist running shoes from VisionMax for only $670.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $1131.99 Style: Modern, Minimalist",
+    "output": "Header: Capture Life\nCompany: HomeHaven\nBody: A modern, minimalist smartwatch from HomeHaven for only $1131.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Sofa Price: $1097.99 Style: Sporty, Energetic",
+    "output": "Header: Time, Smarter\nCompany: BrewEase\nBody: A sporty, energetic sofa from BrewEase for only $1097.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $476.99 Style: Sleek, Professional",
+    "output": "Header: Step Into Comfort\nCompany: BrewEase\nBody: A sleek, professional coffee maker from BrewEase for only $476.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smartphone Price: $369.99 Style: Sleek, Professional",
+    "output": "Header: Capture Life\nCompany: ElectroLux\nBody: A sleek, professional smartphone from ElectroLux for only $369.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $1120.99 Style: Modern, Minimalist",
+    "output": "Header: Capture Life\nCompany: SoundSphere\nBody: A modern, minimalist smart tv from SoundSphere for only $1120.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Blender Price: $110.99 Style: Sporty, Energetic",
+    "output": "Header: Blend in Style\nCompany: NovaTech\nBody: A sporty, energetic blender from NovaTech for only $110.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Smartphone Price: $760.99 Style: Sleek, Professional",
+    "output": "Header: Capture Life\nCompany: BrewEase\nBody: A sleek, professional smartphone from BrewEase for only $760.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Camera Price: $1112.99 Style: Sleek, Professional",
+    "output": "Header: Power in Your Pocket\nCompany: TechNova\nBody: A sleek, professional camera from TechNova for only $1112.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Blender Price: $1379.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Time, Smarter\nCompany: TechNova\nBody: A eco-friendly, adventurous blender from TechNova for only $1379.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1129.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Cinema at Home\nCompany: NovaTech\nBody: A eco-friendly, adventurous gaming laptop from NovaTech for only $1129.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1064.99 Style: Dark, Edgy",
+    "output": "Header: Blend in Style\nCompany: SoundSphere\nBody: A dark, edgy running shoes from SoundSphere for only $1064.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $370.99 Style: Sleek, Professional",
+    "output": "Header: Capture Life\nCompany: SprintX\nBody: A sleek, professional running shoes from SprintX for only $370.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $400.99 Style: Sleek, Professional",
+    "output": "Header: Power in Your Pocket\nCompany: VisionMax\nBody: A sleek, professional coffee maker from VisionMax for only $400.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Blender Price: $32.99 Style: Modern, Minimalist",
+    "output": "Header: Track Every Step\nCompany: HotBrew\nBody: A modern, minimalist blender from HotBrew for only $32.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $938.99 Style: Colorful, Fun",
+    "output": "Header: Step Into Comfort\nCompany: FitPulse\nBody: A colorful, fun electric kettle from FitPulse for only $938.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $752.99 Style: Colorful, Fun",
+    "output": "Header: Time, Smarter\nCompany: ElectroLux\nBody: A colorful, fun coffee maker from ElectroLux for only $752.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $125.99 Style: Dark, Edgy",
+    "output": "Header: Capture Life\nCompany: HomeHaven\nBody: A dark, edgy gaming laptop from HomeHaven for only $125.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Smartwatch Price: $149.99 Style: Dark, Edgy",
+    "output": "Header: Track Every Step\nCompany: BrewEase\nBody: A dark, edgy smartwatch from BrewEase for only $149.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Smartphone Price: $488.99 Style: Dark, Edgy",
+    "output": "Header: Time, Smarter\nCompany: GreenRide\nBody: A dark, edgy smartphone from GreenRide for only $488.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Blender Price: $327.99 Style: Modern, Minimalist",
+    "output": "Header: Unleash the Game\nCompany: HyperCore\nBody: A modern, minimalist blender from HyperCore for only $327.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Sofa Price: $781.99 Style: Futuristic, Bold",
+    "output": "Header: Ride the Future\nCompany: GreenRide\nBody: A futuristic, bold sofa from GreenRide for only $781.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1380.99 Style: Sleek, Professional",
+    "output": "Header: Cinema at Home\nCompany: ElectroLux\nBody: A sleek, professional gaming laptop from ElectroLux for only $1380.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $1382.99 Style: Modern, Minimalist",
+    "output": "Header: Capture Life\nCompany: SprintX\nBody: A modern, minimalist electric bike from SprintX for only $1382.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Sofa Price: $40.99 Style: Colorful, Fun",
+    "output": "Header: Comfort That Lasts\nCompany: GreenRide\nBody: A colorful, fun sofa from GreenRide for only $40.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $1057.99 Style: Sleek, Professional",
+    "output": "Header: Hear Every Detail\nCompany: NovaTech\nBody: A sleek, professional smart tv from NovaTech for only $1057.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Blender Price: $903.99 Style: Futuristic, Bold",
+    "output": "Header: Unleash the Game\nCompany: FitPulse\nBody: A futuristic, bold blender from FitPulse for only $903.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Headphones Price: $606.99 Style: Futuristic, Bold",
+    "output": "Header: Time, Smarter\nCompany: SprintX\nBody: A futuristic, bold headphones from SprintX for only $606.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $834.99 Style: Futuristic, Bold",
+    "output": "Header: Unleash the Game\nCompany: GreenRide\nBody: A futuristic, bold coffee maker from GreenRide for only $834.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $1203.99 Style: Dark, Edgy",
+    "output": "Header: Ride the Future\nCompany: TechNova\nBody: A dark, edgy smartphone from TechNova for only $1203.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $807.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Power in Your Pocket\nCompany: SoundSphere\nBody: A eco-friendly, adventurous coffee maker from SoundSphere for only $807.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $948.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: ElectroLux\nBody: A sleek, professional electric bike from ElectroLux for only $948.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Sofa Price: $161.99 Style: Colorful, Fun",
+    "output": "Header: Comfort That Lasts\nCompany: NovaTech\nBody: A colorful, fun sofa from NovaTech for only $161.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Blender Price: $525.99 Style: Modern, Minimalist",
+    "output": "Header: Ride the Future\nCompany: FitPulse\nBody: A modern, minimalist blender from FitPulse for only $525.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Sofa Price: $130.99 Style: Dark, Edgy",
+    "output": "Header: Brew Perfection\nCompany: FitPulse\nBody: A dark, edgy sofa from FitPulse for only $130.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Blender Price: $1253.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: FitPulse\nBody: A dark, edgy blender from FitPulse for only $1253.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $691.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Comfort That Lasts\nCompany: SprintX\nBody: A eco-friendly, adventurous electric bike from SprintX for only $691.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $1113.99 Style: Sporty, Energetic",
+    "output": "Header: Time, Smarter\nCompany: FitPulse\nBody: A sporty, energetic smartwatch from FitPulse for only $1113.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $459.99 Style: Sleek, Professional",
+    "output": "Header: Unleash the Game\nCompany: HotBrew\nBody: A sleek, professional coffee maker from HotBrew for only $459.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Electric Bike Price: $1195.99 Style: Modern, Minimalist",
+    "output": "Header: Track Every Step\nCompany: HyperCore\nBody: A modern, minimalist electric bike from HyperCore for only $1195.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $305.99 Style: Sporty, Energetic",
+    "output": "Header: Time, Smarter\nCompany: BrewEase\nBody: A sporty, energetic fitness tracker from BrewEase for only $305.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1272.99 Style: Dark, Edgy",
+    "output": "Header: Blend in Style\nCompany: TechNova\nBody: A dark, edgy electric kettle from TechNova for only $1272.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $1041.99 Style: Sporty, Energetic",
+    "output": "Header: Comfort That Lasts\nCompany: HotBrew\nBody: A sporty, energetic smart tv from HotBrew for only $1041.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $315.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Hear Every Detail\nCompany: FitPulse\nBody: A eco-friendly, adventurous smart tv from FitPulse for only $315.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Camera Price: $1363.99 Style: Sleek, Professional",
+    "output": "Header: Unleash the Game\nCompany: HotBrew\nBody: A sleek, professional camera from HotBrew for only $1363.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $1027.99 Style: Modern, Minimalist",
+    "output": "Header: Cinema at Home\nCompany: HotBrew\nBody: A modern, minimalist smartphone from HotBrew for only $1027.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $440.99 Style: Cozy, Modern",
+    "output": "Header: Capture Life\nCompany: HotBrew\nBody: A cozy, modern coffee maker from HotBrew for only $440.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Smartphone Price: $1473.99 Style: Sleek, Professional",
+    "output": "Header: Power in Your Pocket\nCompany: BrewEase\nBody: A sleek, professional smartphone from BrewEase for only $1473.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $994.99 Style: Colorful, Fun",
+    "output": "Header: Cinema at Home\nCompany: GreenRide\nBody: A colorful, fun gaming laptop from GreenRide for only $994.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $669.99 Style: Cozy, Modern",
+    "output": "Header: Power in Your Pocket\nCompany: HyperCore\nBody: A cozy, modern gaming laptop from HyperCore for only $669.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $865.99 Style: Sleek, Professional",
+    "output": "Header: Blend in Style\nCompany: TechNova\nBody: A sleek, professional running shoes from TechNova for only $865.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $38.99 Style: Colorful, Fun",
+    "output": "Header: Ride the Future\nCompany: HotBrew\nBody: A colorful, fun electric kettle from HotBrew for only $38.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Camera Price: $370.99 Style: Dark, Edgy",
+    "output": "Header: Capture Life\nCompany: NovaTech\nBody: A dark, edgy camera from NovaTech for only $370.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $609.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Brew Perfection\nCompany: HomeHaven\nBody: A eco-friendly, adventurous electric kettle from HomeHaven for only $609.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $672.99 Style: Sporty, Energetic",
+    "output": "Header: Track Every Step\nCompany: FitPulse\nBody: A sporty, energetic smartphone from FitPulse for only $672.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Smartphone Price: $595.99 Style: Sleek, Professional",
+    "output": "Header: Hear Every Detail\nCompany: BrewEase\nBody: A sleek, professional smartphone from BrewEase for only $595.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Camera Price: $1093.99 Style: Cozy, Modern",
+    "output": "Header: Unleash the Game\nCompany: GreenRide\nBody: A cozy, modern camera from GreenRide for only $1093.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smartphone Price: $540.99 Style: Colorful, Fun",
+    "output": "Header: Blend in Style\nCompany: HyperCore\nBody: A colorful, fun smartphone from HyperCore for only $540.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1239.99 Style: Modern, Minimalist",
+    "output": "Header: Hear Every Detail\nCompany: ElectroLux\nBody: A modern, minimalist coffee maker from ElectroLux for only $1239.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Sofa Price: $1436.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Hear Every Detail\nCompany: BrewEase\nBody: A eco-friendly, adventurous sofa from BrewEase for only $1436.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Smartwatch Price: $496.99 Style: Colorful, Fun",
+    "output": "Header: Hear Every Detail\nCompany: BrewEase\nBody: A colorful, fun smartwatch from BrewEase for only $496.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $320.99 Style: Futuristic, Bold",
+    "output": "Header: Comfort That Lasts\nCompany: HotBrew\nBody: A futuristic, bold electric kettle from HotBrew for only $320.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smart TV Price: $153.99 Style: Modern, Minimalist",
+    "output": "Header: Unleash the Game\nCompany: NovaTech\nBody: A modern, minimalist smart tv from NovaTech for only $153.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Sofa Price: $509.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Brew Perfection\nCompany: SoundSphere\nBody: A eco-friendly, adventurous sofa from SoundSphere for only $509.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1470.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Blend in Style\nCompany: GreenRide\nBody: A eco-friendly, adventurous coffee maker from GreenRide for only $1470.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $570.99 Style: Modern, Minimalist",
+    "output": "Header: Ride the Future\nCompany: BrewEase\nBody: A modern, minimalist electric kettle from BrewEase for only $570.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1038.99 Style: Sleek, Professional",
+    "output": "Header: Blend in Style\nCompany: NovaTech\nBody: A sleek, professional coffee maker from NovaTech for only $1038.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $389.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: SoundSphere\nBody: A modern, minimalist coffee maker from SoundSphere for only $389.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1305.99 Style: Dark, Edgy",
+    "output": "Header: Cinema at Home\nCompany: HomeHaven\nBody: A dark, edgy fitness tracker from HomeHaven for only $1305.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Sofa Price: $436.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Time, Smarter\nCompany: VisionMax\nBody: A eco-friendly, adventurous sofa from VisionMax for only $436.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $762.99 Style: Modern, Minimalist",
+    "output": "Header: Cinema at Home\nCompany: VisionMax\nBody: A modern, minimalist smart tv from VisionMax for only $762.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Sofa Price: $149.99 Style: Dark, Edgy",
+    "output": "Header: Power in Your Pocket\nCompany: HomeHaven\nBody: A dark, edgy sofa from HomeHaven for only $149.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Camera Price: $874.99 Style: Dark, Edgy",
+    "output": "Header: Ride the Future\nCompany: SprintX\nBody: A dark, edgy camera from SprintX for only $874.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $582.99 Style: Futuristic, Bold",
+    "output": "Header: Cinema at Home\nCompany: TechNova\nBody: A futuristic, bold fitness tracker from TechNova for only $582.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $644.99 Style: Dark, Edgy",
+    "output": "Header: Step Into Comfort\nCompany: HyperCore\nBody: A dark, edgy gaming laptop from HyperCore for only $644.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1480.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Track Every Step\nCompany: HomeHaven\nBody: A eco-friendly, adventurous running shoes from HomeHaven for only $1480.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1150.99 Style: Dark, Edgy",
+    "output": "Header: Step Into Comfort\nCompany: HomeHaven\nBody: A dark, edgy gaming laptop from HomeHaven for only $1150.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Camera Price: $1157.99 Style: Sporty, Energetic",
+    "output": "Header: Blend in Style\nCompany: BrewEase\nBody: A sporty, energetic camera from BrewEase for only $1157.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1414.99 Style: Sleek, Professional",
+    "output": "Header: Power in Your Pocket\nCompany: ElectroLux\nBody: A sleek, professional running shoes from ElectroLux for only $1414.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Smart TV Price: $831.99 Style: Dark, Edgy",
+    "output": "Header: Step Into Comfort\nCompany: ElectroLux\nBody: A dark, edgy smart tv from ElectroLux for only $831.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Camera Price: $267.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: TechNova\nBody: A cozy, modern camera from TechNova for only $267.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $218.99 Style: Dark, Edgy",
+    "output": "Header: Track Every Step\nCompany: HomeHaven\nBody: A dark, edgy smart tv from HomeHaven for only $218.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Camera Price: $695.99 Style: Colorful, Fun",
+    "output": "Header: Ride the Future\nCompany: SoundSphere\nBody: A colorful, fun camera from SoundSphere for only $695.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Blender Price: $66.99 Style: Sporty, Energetic",
+    "output": "Header: Brew Perfection\nCompany: NovaTech\nBody: A sporty, energetic blender from NovaTech for only $66.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $155.99 Style: Sleek, Professional",
+    "output": "Header: Time, Smarter\nCompany: BrewEase\nBody: A sleek, professional running shoes from BrewEase for only $155.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $885.99 Style: Cozy, Modern",
+    "output": "Header: Power in Your Pocket\nCompany: HomeHaven\nBody: A cozy, modern smart tv from HomeHaven for only $885.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Sofa Price: $519.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Brew Perfection\nCompany: SoundSphere\nBody: A eco-friendly, adventurous sofa from SoundSphere for only $519.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Headphones Price: $966.99 Style: Sporty, Energetic",
+    "output": "Header: Track Every Step\nCompany: HyperCore\nBody: A sporty, energetic headphones from HyperCore for only $966.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $570.99 Style: Sporty, Energetic",
+    "output": "Header: Unleash the Game\nCompany: TechNova\nBody: A sporty, energetic smart tv from TechNova for only $570.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $266.99 Style: Dark, Edgy",
+    "output": "Header: Capture Life\nCompany: HomeHaven\nBody: A dark, edgy electric bike from HomeHaven for only $266.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smart TV Price: $107.99 Style: Cozy, Modern",
+    "output": "Header: Ride the Future\nCompany: HotBrew\nBody: A cozy, modern smart tv from HotBrew for only $107.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $973.99 Style: Cozy, Modern",
+    "output": "Header: Hear Every Detail\nCompany: TechNova\nBody: A cozy, modern fitness tracker from TechNova for only $973.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1209.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: SoundSphere\nBody: A dark, edgy fitness tracker from SoundSphere for only $1209.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1287.99 Style: Dark, Edgy",
+    "output": "Header: Track Every Step\nCompany: SprintX\nBody: A dark, edgy headphones from SprintX for only $1287.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Sofa Price: $1123.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Hear Every Detail\nCompany: HyperCore\nBody: A eco-friendly, adventurous sofa from HyperCore for only $1123.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $592.99 Style: Modern, Minimalist",
+    "output": "Header: Time, Smarter\nCompany: NovaTech\nBody: A modern, minimalist smartphone from NovaTech for only $592.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $1252.99 Style: Futuristic, Bold",
+    "output": "Header: Capture Life\nCompany: ElectroLux\nBody: A futuristic, bold smartphone from ElectroLux for only $1252.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Sofa Price: $1094.99 Style: Modern, Minimalist",
+    "output": "Header: Unleash the Game\nCompany: HyperCore\nBody: A modern, minimalist sofa from HyperCore for only $1094.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $1086.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: HomeHaven\nBody: A dark, edgy smartwatch from HomeHaven for only $1086.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $61.99 Style: Futuristic, Bold",
+    "output": "Header: Blend in Style\nCompany: BrewEase\nBody: A futuristic, bold coffee maker from BrewEase for only $61.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Camera Price: $998.99 Style: Modern, Minimalist",
+    "output": "Header: Ride the Future\nCompany: HyperCore\nBody: A modern, minimalist camera from HyperCore for only $998.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $877.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: TechNova\nBody: A sleek, professional fitness tracker from TechNova for only $877.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Camera Price: $380.99 Style: Sleek, Professional",
+    "output": "Header: Hear Every Detail\nCompany: HyperCore\nBody: A sleek, professional camera from HyperCore for only $380.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Blender Price: $855.99 Style: Colorful, Fun",
+    "output": "Header: Cinema at Home\nCompany: HotBrew\nBody: A colorful, fun blender from HotBrew for only $855.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smartphone Price: $1288.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Unleash the Game\nCompany: HomeHaven\nBody: A eco-friendly, adventurous smartphone from HomeHaven for only $1288.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1466.99 Style: Colorful, Fun",
+    "output": "Header: Track Every Step\nCompany: SprintX\nBody: A colorful, fun coffee maker from SprintX for only $1466.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $879.99 Style: Sleek, Professional",
+    "output": "Header: Brew Perfection\nCompany: ElectroLux\nBody: A sleek, professional gaming laptop from ElectroLux for only $879.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $932.99 Style: Sporty, Energetic",
+    "output": "Header: Hear Every Detail\nCompany: VisionMax\nBody: A sporty, energetic gaming laptop from VisionMax for only $932.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Sofa Price: $1117.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Step Into Comfort\nCompany: BrewEase\nBody: A eco-friendly, adventurous sofa from BrewEase for only $1117.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $226.99 Style: Colorful, Fun",
+    "output": "Header: Capture Life\nCompany: SprintX\nBody: A colorful, fun running shoes from SprintX for only $226.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Blender Price: $1102.99 Style: Futuristic, Bold",
+    "output": "Header: Brew Perfection\nCompany: BrewEase\nBody: A futuristic, bold blender from BrewEase for only $1102.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $996.99 Style: Cozy, Modern",
+    "output": "Header: Blend in Style\nCompany: HyperCore\nBody: A cozy, modern smartphone from HyperCore for only $996.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1191.99 Style: Cozy, Modern",
+    "output": "Header: Time, Smarter\nCompany: VisionMax\nBody: A cozy, modern electric kettle from VisionMax for only $1191.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1401.99 Style: Cozy, Modern",
+    "output": "Header: Ride the Future\nCompany: NovaTech\nBody: A cozy, modern headphones from NovaTech for only $1401.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $662.99 Style: Dark, Edgy",
+    "output": "Header: Power in Your Pocket\nCompany: HomeHaven\nBody: A dark, edgy running shoes from HomeHaven for only $662.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $210.99 Style: Modern, Minimalist",
+    "output": "Header: Cinema at Home\nCompany: TechNova\nBody: A modern, minimalist running shoes from TechNova for only $210.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Smartphone Price: $778.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Ride the Future\nCompany: VisionMax\nBody: A eco-friendly, adventurous smartphone from VisionMax for only $778.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smartphone Price: $1130.99 Style: Dark, Edgy",
+    "output": "Header: Power in Your Pocket\nCompany: FitPulse\nBody: A dark, edgy smartphone from FitPulse for only $1130.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $253.99 Style: Sporty, Energetic",
+    "output": "Header: Power in Your Pocket\nCompany: SprintX\nBody: A sporty, energetic smart tv from SprintX for only $253.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smart TV Price: $1410.99 Style: Colorful, Fun",
+    "output": "Header: Step Into Comfort\nCompany: BrewEase\nBody: A colorful, fun smart tv from BrewEase for only $1410.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Sofa Price: $753.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Unleash the Game\nCompany: FitPulse\nBody: A eco-friendly, adventurous sofa from FitPulse for only $753.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $787.99 Style: Modern, Minimalist",
+    "output": "Header: Time, Smarter\nCompany: HyperCore\nBody: A modern, minimalist coffee maker from HyperCore for only $787.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Headphones Price: $872.99 Style: Futuristic, Bold",
+    "output": "Header: Cinema at Home\nCompany: HomeHaven\nBody: A futuristic, bold headphones from HomeHaven for only $872.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Blender Price: $900.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Cinema at Home\nCompany: HyperCore\nBody: A eco-friendly, adventurous blender from HyperCore for only $900.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $969.99 Style: Sporty, Energetic",
+    "output": "Header: Ride the Future\nCompany: SprintX\nBody: A sporty, energetic coffee maker from SprintX for only $969.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $50.99 Style: Modern, Minimalist",
+    "output": "Header: Power in Your Pocket\nCompany: SoundSphere\nBody: A modern, minimalist smartphone from SoundSphere for only $50.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Blender Price: $663.99 Style: Sleek, Professional",
+    "output": "Header: Cinema at Home\nCompany: FitPulse\nBody: A sleek, professional blender from FitPulse for only $663.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Blender Price: $143.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Capture Life\nCompany: HomeHaven\nBody: A eco-friendly, adventurous blender from HomeHaven for only $143.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smartphone Price: $1045.99 Style: Futuristic, Bold",
+    "output": "Header: Time, Smarter\nCompany: ElectroLux\nBody: A futuristic, bold smartphone from ElectroLux for only $1045.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Camera Price: $525.99 Style: Colorful, Fun",
+    "output": "Header: Cinema at Home\nCompany: VisionMax\nBody: A colorful, fun camera from VisionMax for only $525.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Blender Price: $1475.99 Style: Dark, Edgy",
+    "output": "Header: Power in Your Pocket\nCompany: SoundSphere\nBody: A dark, edgy blender from SoundSphere for only $1475.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1288.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Time, Smarter\nCompany: SprintX\nBody: A eco-friendly, adventurous fitness tracker from SprintX for only $1288.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Smartphone Price: $324.99 Style: Dark, Edgy",
+    "output": "Header: Cinema at Home\nCompany: HomeHaven\nBody: A dark, edgy smartphone from HomeHaven for only $324.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1479.99 Style: Modern, Minimalist",
+    "output": "Header: Time, Smarter\nCompany: BrewEase\nBody: A modern, minimalist headphones from BrewEase for only $1479.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1307.99 Style: Futuristic, Bold",
+    "output": "Header: Track Every Step\nCompany: SoundSphere\nBody: A futuristic, bold gaming laptop from SoundSphere for only $1307.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Camera Price: $1245.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Unleash the Game\nCompany: HotBrew\nBody: A eco-friendly, adventurous camera from HotBrew for only $1245.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Camera Price: $401.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Comfort That Lasts\nCompany: HyperCore\nBody: A eco-friendly, adventurous camera from HyperCore for only $401.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Blender Price: $183.99 Style: Cozy, Modern",
+    "output": "Header: Unleash the Game\nCompany: SprintX\nBody: A cozy, modern blender from SprintX for only $183.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Camera Price: $495.99 Style: Colorful, Fun",
+    "output": "Header: Brew Perfection\nCompany: ElectroLux\nBody: A colorful, fun camera from ElectroLux for only $495.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $626.99 Style: Dark, Edgy",
+    "output": "Header: Blend in Style\nCompany: FitPulse\nBody: A dark, edgy gaming laptop from FitPulse for only $626.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $883.99 Style: Colorful, Fun",
+    "output": "Header: Ride the Future\nCompany: VisionMax\nBody: A colorful, fun electric kettle from VisionMax for only $883.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $837.99 Style: Modern, Minimalist",
+    "output": "Header: Blend in Style\nCompany: SprintX\nBody: A modern, minimalist running shoes from SprintX for only $837.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Sofa Price: $1367.99 Style: Sleek, Professional",
+    "output": "Header: Capture Life\nCompany: VisionMax\nBody: A sleek, professional sofa from VisionMax for only $1367.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $276.99 Style: Sleek, Professional",
+    "output": "Header: Ride the Future\nCompany: HotBrew\nBody: A sleek, professional fitness tracker from HotBrew for only $276.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1473.99 Style: Modern, Minimalist",
+    "output": "Header: Time, Smarter\nCompany: NovaTech\nBody: A modern, minimalist running shoes from NovaTech for only $1473.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $974.99 Style: Colorful, Fun",
+    "output": "Header: Hear Every Detail\nCompany: ElectroLux\nBody: A colorful, fun fitness tracker from ElectroLux for only $974.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $233.99 Style: Sporty, Energetic",
+    "output": "Header: Comfort That Lasts\nCompany: FitPulse\nBody: A sporty, energetic smart tv from FitPulse for only $233.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $111.99 Style: Sleek, Professional",
+    "output": "Header: Time, Smarter\nCompany: SprintX\nBody: A sleek, professional smart tv from SprintX for only $111.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $771.99 Style: Sleek, Professional",
+    "output": "Header: Unleash the Game\nCompany: VisionMax\nBody: A sleek, professional coffee maker from VisionMax for only $771.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Blender Price: $1185.99 Style: Sleek, Professional",
+    "output": "Header: Power in Your Pocket\nCompany: SoundSphere\nBody: A sleek, professional blender from SoundSphere for only $1185.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $981.99 Style: Dark, Edgy",
+    "output": "Header: Cinema at Home\nCompany: NovaTech\nBody: A dark, edgy fitness tracker from NovaTech for only $981.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $697.99 Style: Sleek, Professional",
+    "output": "Header: Blend in Style\nCompany: SprintX\nBody: A sleek, professional electric kettle from SprintX for only $697.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $362.99 Style: Futuristic, Bold",
+    "output": "Header: Cinema at Home\nCompany: VisionMax\nBody: A futuristic, bold smartphone from VisionMax for only $362.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Sofa Price: $994.99 Style: Cozy, Modern",
+    "output": "Header: Power in Your Pocket\nCompany: TechNova\nBody: A cozy, modern sofa from TechNova for only $994.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Sofa Price: $1223.99 Style: Sleek, Professional",
+    "output": "Header: Cinema at Home\nCompany: SprintX\nBody: A sleek, professional sofa from SprintX for only $1223.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Camera Price: $599.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Cinema at Home\nCompany: SoundSphere\nBody: A eco-friendly, adventurous camera from SoundSphere for only $599.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $857.99 Style: Cozy, Modern",
+    "output": "Header: Brew Perfection\nCompany: SoundSphere\nBody: A cozy, modern electric bike from SoundSphere for only $857.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Headphones Price: $941.99 Style: Colorful, Fun",
+    "output": "Header: Time, Smarter\nCompany: HyperCore\nBody: A colorful, fun headphones from HyperCore for only $941.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1308.99 Style: Dark, Edgy",
+    "output": "Header: Capture Life\nCompany: SoundSphere\nBody: A dark, edgy fitness tracker from SoundSphere for only $1308.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1028.99 Style: Dark, Edgy",
+    "output": "Header: Ride the Future\nCompany: NovaTech\nBody: A dark, edgy fitness tracker from NovaTech for only $1028.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $46.99 Style: Futuristic, Bold",
+    "output": "Header: Cinema at Home\nCompany: BrewEase\nBody: A futuristic, bold running shoes from BrewEase for only $46.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Blender Price: $1039.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Hear Every Detail\nCompany: ElectroLux\nBody: A eco-friendly, adventurous blender from ElectroLux for only $1039.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $784.99 Style: Sporty, Energetic",
+    "output": "Header: Ride the Future\nCompany: SprintX\nBody: A sporty, energetic coffee maker from SprintX for only $784.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $687.99 Style: Cozy, Modern",
+    "output": "Header: Cinema at Home\nCompany: SprintX\nBody: A cozy, modern electric kettle from SprintX for only $687.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Blender Price: $543.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Power in Your Pocket\nCompany: HyperCore\nBody: A eco-friendly, adventurous blender from HyperCore for only $543.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Camera Price: $389.99 Style: Dark, Edgy",
+    "output": "Header: Cinema at Home\nCompany: ElectroLux\nBody: A dark, edgy camera from ElectroLux for only $389.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smartwatch Price: $646.99 Style: Sleek, Professional",
+    "output": "Header: Cinema at Home\nCompany: ElectroLux\nBody: A sleek, professional smartwatch from ElectroLux for only $646.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Sofa Price: $49.99 Style: Modern, Minimalist",
+    "output": "Header: Blend in Style\nCompany: HyperCore\nBody: A modern, minimalist sofa from HyperCore for only $49.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1274.99 Style: Futuristic, Bold",
+    "output": "Header: Step Into Comfort\nCompany: ElectroLux\nBody: A futuristic, bold headphones from ElectroLux for only $1274.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Camera Price: $1120.99 Style: Futuristic, Bold",
+    "output": "Header: Time, Smarter\nCompany: ElectroLux\nBody: A futuristic, bold camera from ElectroLux for only $1120.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Blender Price: $983.99 Style: Sleek, Professional",
+    "output": "Header: Time, Smarter\nCompany: SoundSphere\nBody: A sleek, professional blender from SoundSphere for only $983.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1001.99 Style: Modern, Minimalist",
+    "output": "Header: Brew Perfection\nCompany: VisionMax\nBody: A modern, minimalist running shoes from VisionMax for only $1001.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Smartwatch Price: $983.99 Style: Futuristic, Bold",
+    "output": "Header: Brew Perfection\nCompany: HomeHaven\nBody: A futuristic, bold smartwatch from HomeHaven for only $983.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $565.99 Style: Sleek, Professional",
+    "output": "Header: Power in Your Pocket\nCompany: SoundSphere\nBody: A sleek, professional electric bike from SoundSphere for only $565.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Camera Price: $1285.99 Style: Cozy, Modern",
+    "output": "Header: Track Every Step\nCompany: BrewEase\nBody: A cozy, modern camera from BrewEase for only $1285.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $709.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Capture Life\nCompany: BrewEase\nBody: A eco-friendly, adventurous electric bike from BrewEase for only $709.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $758.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: ElectroLux\nBody: A cozy, modern gaming laptop from ElectroLux for only $758.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Blender Price: $864.99 Style: Modern, Minimalist",
+    "output": "Header: Unleash the Game\nCompany: HomeHaven\nBody: A modern, minimalist blender from HomeHaven for only $864.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Blender Price: $881.99 Style: Cozy, Modern",
+    "output": "Header: Unleash the Game\nCompany: GreenRide\nBody: A cozy, modern blender from GreenRide for only $881.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $361.99 Style: Cozy, Modern",
+    "output": "Header: Blend in Style\nCompany: GreenRide\nBody: A cozy, modern gaming laptop from GreenRide for only $361.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Camera Price: $1054.99 Style: Futuristic, Bold",
+    "output": "Header: Blend in Style\nCompany: HyperCore\nBody: A futuristic, bold camera from HyperCore for only $1054.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Blender Price: $1094.99 Style: Cozy, Modern",
+    "output": "Header: Ride the Future\nCompany: SoundSphere\nBody: A cozy, modern blender from SoundSphere for only $1094.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Sofa Price: $1350.99 Style: Futuristic, Bold",
+    "output": "Header: Capture Life\nCompany: HotBrew\nBody: A futuristic, bold sofa from HotBrew for only $1350.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Camera Price: $1043.99 Style: Colorful, Fun",
+    "output": "Header: Step Into Comfort\nCompany: HomeHaven\nBody: A colorful, fun camera from HomeHaven for only $1043.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Blender Price: $1146.99 Style: Colorful, Fun",
+    "output": "Header: Blend in Style\nCompany: NovaTech\nBody: A colorful, fun blender from NovaTech for only $1146.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1087.99 Style: Modern, Minimalist",
+    "output": "Header: Hear Every Detail\nCompany: HomeHaven\nBody: A modern, minimalist headphones from HomeHaven for only $1087.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Blender Price: $831.99 Style: Modern, Minimalist",
+    "output": "Header: Unleash the Game\nCompany: BrewEase\nBody: A modern, minimalist blender from BrewEase for only $831.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $960.99 Style: Colorful, Fun",
+    "output": "Header: Blend in Style\nCompany: ElectroLux\nBody: A colorful, fun electric bike from ElectroLux for only $960.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $703.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: VisionMax\nBody: A modern, minimalist smartphone from VisionMax for only $703.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Blender Price: $731.99 Style: Sleek, Professional",
+    "output": "Header: Comfort That Lasts\nCompany: BrewEase\nBody: A sleek, professional blender from BrewEase for only $731.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $256.99 Style: Modern, Minimalist",
+    "output": "Header: Ride the Future\nCompany: ElectroLux\nBody: A modern, minimalist smartwatch from ElectroLux for only $256.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Headphones Price: $407.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Brew Perfection\nCompany: TechNova\nBody: A eco-friendly, adventurous headphones from TechNova for only $407.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Headphones Price: $985.99 Style: Sleek, Professional",
+    "output": "Header: Unleash the Game\nCompany: SprintX\nBody: A sleek, professional headphones from SprintX for only $985.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Smartphone Price: $63.99 Style: Dark, Edgy",
+    "output": "Header: Track Every Step\nCompany: ElectroLux\nBody: A dark, edgy smartphone from ElectroLux for only $63.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $1195.99 Style: Dark, Edgy",
+    "output": "Header: Power in Your Pocket\nCompany: GreenRide\nBody: A dark, edgy smartphone from GreenRide for only $1195.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Running Shoes Price: $462.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Power in Your Pocket\nCompany: TechNova\nBody: A eco-friendly, adventurous running shoes from TechNova for only $462.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $501.99 Style: Sleek, Professional",
+    "output": "Header: Ride the Future\nCompany: BrewEase\nBody: A sleek, professional electric kettle from BrewEase for only $501.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Camera Price: $451.99 Style: Dark, Edgy",
+    "output": "Header: Step Into Comfort\nCompany: HotBrew\nBody: A dark, edgy camera from HotBrew for only $451.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Sofa Price: $253.99 Style: Futuristic, Bold",
+    "output": "Header: Step Into Comfort\nCompany: NovaTech\nBody: A futuristic, bold sofa from NovaTech for only $253.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1102.99 Style: Cozy, Modern",
+    "output": "Header: Power in Your Pocket\nCompany: GreenRide\nBody: A cozy, modern fitness tracker from GreenRide for only $1102.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $937.99 Style: Cozy, Modern",
+    "output": "Header: Hear Every Detail\nCompany: NovaTech\nBody: A cozy, modern fitness tracker from NovaTech for only $937.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Blender Price: $160.99 Style: Colorful, Fun",
+    "output": "Header: Brew Perfection\nCompany: BrewEase\nBody: A colorful, fun blender from BrewEase for only $160.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Smart TV Price: $201.99 Style: Cozy, Modern",
+    "output": "Header: Track Every Step\nCompany: HomeHaven\nBody: A cozy, modern smart tv from HomeHaven for only $201.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Headphones Price: $922.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: HyperCore\nBody: A dark, edgy headphones from HyperCore for only $922.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Camera Price: $742.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: HyperCore\nBody: A sleek, professional camera from HyperCore for only $742.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1348.99 Style: Futuristic, Bold",
+    "output": "Header: Cinema at Home\nCompany: SoundSphere\nBody: A futuristic, bold running shoes from SoundSphere for only $1348.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1472.99 Style: Futuristic, Bold",
+    "output": "Header: Time, Smarter\nCompany: FitPulse\nBody: A futuristic, bold coffee maker from FitPulse for only $1472.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $461.99 Style: Sporty, Energetic",
+    "output": "Header: Power in Your Pocket\nCompany: ElectroLux\nBody: A sporty, energetic electric bike from ElectroLux for only $461.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1449.99 Style: Cozy, Modern",
+    "output": "Header: Unleash the Game\nCompany: SprintX\nBody: A cozy, modern fitness tracker from SprintX for only $1449.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $1260.99 Style: Sleek, Professional",
+    "output": "Header: Step Into Comfort\nCompany: BrewEase\nBody: A sleek, professional smart tv from BrewEase for only $1260.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1080.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: FitPulse\nBody: A cozy, modern fitness tracker from FitPulse for only $1080.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1188.99 Style: Sleek, Professional",
+    "output": "Header: Cinema at Home\nCompany: GreenRide\nBody: A sleek, professional electric kettle from GreenRide for only $1188.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1093.99 Style: Colorful, Fun",
+    "output": "Header: Hear Every Detail\nCompany: TechNova\nBody: A colorful, fun headphones from TechNova for only $1093.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Bike Price: $139.99 Style: Dark, Edgy",
+    "output": "Header: Blend in Style\nCompany: TechNova\nBody: A dark, edgy electric bike from TechNova for only $139.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Sofa Price: $1289.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: VisionMax\nBody: A sleek, professional sofa from VisionMax for only $1289.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $113.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Track Every Step\nCompany: HomeHaven\nBody: A eco-friendly, adventurous fitness tracker from HomeHaven for only $113.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $595.99 Style: Sleek, Professional",
+    "output": "Header: Time, Smarter\nCompany: ElectroLux\nBody: A sleek, professional running shoes from ElectroLux for only $595.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $670.99 Style: Sleek, Professional",
+    "output": "Header: Capture Life\nCompany: FitPulse\nBody: A sleek, professional running shoes from FitPulse for only $670.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Sofa Price: $568.99 Style: Colorful, Fun",
+    "output": "Header: Time, Smarter\nCompany: HomeHaven\nBody: A colorful, fun sofa from HomeHaven for only $568.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Bike Price: $437.99 Style: Sporty, Energetic",
+    "output": "Header: Capture Life\nCompany: FitPulse\nBody: A sporty, energetic electric bike from FitPulse for only $437.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Smartphone Price: $78.99 Style: Cozy, Modern",
+    "output": "Header: Unleash the Game\nCompany: NovaTech\nBody: A cozy, modern smartphone from NovaTech for only $78.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1383.99 Style: Sporty, Energetic",
+    "output": "Header: Cinema at Home\nCompany: HomeHaven\nBody: A sporty, energetic electric kettle from HomeHaven for only $1383.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1139.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: HotBrew\nBody: A cozy, modern headphones from HotBrew for only $1139.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Blender Price: $305.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Step Into Comfort\nCompany: HomeHaven\nBody: A eco-friendly, adventurous blender from HomeHaven for only $305.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $641.99 Style: Dark, Edgy",
+    "output": "Header: Brew Perfection\nCompany: SoundSphere\nBody: A dark, edgy coffee maker from SoundSphere for only $641.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $1197.99 Style: Sleek, Professional",
+    "output": "Header: Step Into Comfort\nCompany: NovaTech\nBody: A sleek, professional smartphone from NovaTech for only $1197.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Blender Price: $1233.99 Style: Sleek, Professional",
+    "output": "Header: Unleash the Game\nCompany: HotBrew\nBody: A sleek, professional blender from HotBrew for only $1233.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1137.99 Style: Modern, Minimalist",
+    "output": "Header: Ride the Future\nCompany: SprintX\nBody: A modern, minimalist running shoes from SprintX for only $1137.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $97.99 Style: Futuristic, Bold",
+    "output": "Header: Blend in Style\nCompany: BrewEase\nBody: A futuristic, bold fitness tracker from BrewEase for only $97.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $1392.99 Style: Futuristic, Bold",
+    "output": "Header: Ride the Future\nCompany: NovaTech\nBody: A futuristic, bold smart tv from NovaTech for only $1392.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $1235.99 Style: Futuristic, Bold",
+    "output": "Header: Step Into Comfort\nCompany: BrewEase\nBody: A futuristic, bold smart tv from BrewEase for only $1235.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $403.99 Style: Sleek, Professional",
+    "output": "Header: Step Into Comfort\nCompany: VisionMax\nBody: A sleek, professional coffee maker from VisionMax for only $403.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Camera Price: $874.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Unleash the Game\nCompany: ElectroLux\nBody: A eco-friendly, adventurous camera from ElectroLux for only $874.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $125.99 Style: Sporty, Energetic",
+    "output": "Header: Track Every Step\nCompany: HotBrew\nBody: A sporty, energetic fitness tracker from HotBrew for only $125.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Smartwatch Price: $1261.99 Style: Colorful, Fun",
+    "output": "Header: Capture Life\nCompany: GreenRide\nBody: A colorful, fun smartwatch from GreenRide for only $1261.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Smartwatch Price: $494.99 Style: Modern, Minimalist",
+    "output": "Header: Time, Smarter\nCompany: HomeHaven\nBody: A modern, minimalist smartwatch from HomeHaven for only $494.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Sofa Price: $797.99 Style: Sporty, Energetic",
+    "output": "Header: Blend in Style\nCompany: HotBrew\nBody: A sporty, energetic sofa from HotBrew for only $797.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Sofa Price: $419.99 Style: Modern, Minimalist",
+    "output": "Header: Blend in Style\nCompany: FitPulse\nBody: A modern, minimalist sofa from FitPulse for only $419.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Camera Price: $1270.99 Style: Cozy, Modern",
+    "output": "Header: Time, Smarter\nCompany: SoundSphere\nBody: A cozy, modern camera from SoundSphere for only $1270.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $1222.99 Style: Cozy, Modern",
+    "output": "Header: Unleash the Game\nCompany: NovaTech\nBody: A cozy, modern smart tv from NovaTech for only $1222.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Sofa Price: $66.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: HotBrew\nBody: A cozy, modern sofa from HotBrew for only $66.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1248.99 Style: Dark, Edgy",
+    "output": "Header: Cinema at Home\nCompany: VisionMax\nBody: A dark, edgy electric kettle from VisionMax for only $1248.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $879.99 Style: Cozy, Modern",
+    "output": "Header: Cinema at Home\nCompany: HyperCore\nBody: A cozy, modern gaming laptop from HyperCore for only $879.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1331.99 Style: Modern, Minimalist",
+    "output": "Header: Cinema at Home\nCompany: GreenRide\nBody: A modern, minimalist running shoes from GreenRide for only $1331.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $204.99 Style: Futuristic, Bold",
+    "output": "Header: Time, Smarter\nCompany: NovaTech\nBody: A futuristic, bold electric bike from NovaTech for only $204.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Sofa Price: $1347.99 Style: Cozy, Modern",
+    "output": "Header: Hear Every Detail\nCompany: FitPulse\nBody: A cozy, modern sofa from FitPulse for only $1347.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smartwatch Price: $546.99 Style: Colorful, Fun",
+    "output": "Header: Blend in Style\nCompany: SprintX\nBody: A colorful, fun smartwatch from SprintX for only $546.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $370.99 Style: Sporty, Energetic",
+    "output": "Header: Cinema at Home\nCompany: GreenRide\nBody: A sporty, energetic fitness tracker from GreenRide for only $370.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1177.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Unleash the Game\nCompany: SprintX\nBody: A eco-friendly, adventurous running shoes from SprintX for only $1177.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $1041.99 Style: Modern, Minimalist",
+    "output": "Header: Track Every Step\nCompany: SoundSphere\nBody: A modern, minimalist smartwatch from SoundSphere for only $1041.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1170.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Ride the Future\nCompany: HotBrew\nBody: A eco-friendly, adventurous gaming laptop from HotBrew for only $1170.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $660.99 Style: Sporty, Energetic",
+    "output": "Header: Hear Every Detail\nCompany: SprintX\nBody: A sporty, energetic electric kettle from SprintX for only $660.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $1180.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Step Into Comfort\nCompany: VisionMax\nBody: A eco-friendly, adventurous electric bike from VisionMax for only $1180.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $776.99 Style: Sporty, Energetic",
+    "output": "Header: Track Every Step\nCompany: HotBrew\nBody: A sporty, energetic electric bike from HotBrew for only $776.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $725.99 Style: Futuristic, Bold",
+    "output": "Header: Power in Your Pocket\nCompany: SoundSphere\nBody: A futuristic, bold running shoes from SoundSphere for only $725.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smartwatch Price: $427.99 Style: Colorful, Fun",
+    "output": "Header: Hear Every Detail\nCompany: HotBrew\nBody: A colorful, fun smartwatch from HotBrew for only $427.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Camera Price: $58.99 Style: Sporty, Energetic",
+    "output": "Header: Brew Perfection\nCompany: ElectroLux\nBody: A sporty, energetic camera from ElectroLux for only $58.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smartphone Price: $1081.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Cinema at Home\nCompany: TechNova\nBody: A eco-friendly, adventurous smartphone from TechNova for only $1081.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $344.99 Style: Sporty, Energetic",
+    "output": "Header: Ride the Future\nCompany: VisionMax\nBody: A sporty, energetic gaming laptop from VisionMax for only $344.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Blender Price: $457.99 Style: Sleek, Professional",
+    "output": "Header: Hear Every Detail\nCompany: HyperCore\nBody: A sleek, professional blender from HyperCore for only $457.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1077.99 Style: Sporty, Energetic",
+    "output": "Header: Step Into Comfort\nCompany: HotBrew\nBody: A sporty, energetic gaming laptop from HotBrew for only $1077.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1211.99 Style: Cozy, Modern",
+    "output": "Header: Cinema at Home\nCompany: FitPulse\nBody: A cozy, modern electric kettle from FitPulse for only $1211.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Blender Price: $48.99 Style: Dark, Edgy",
+    "output": "Header: Comfort That Lasts\nCompany: VisionMax\nBody: A dark, edgy blender from VisionMax for only $48.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1310.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Unleash the Game\nCompany: ElectroLux\nBody: A eco-friendly, adventurous coffee maker from ElectroLux for only $1310.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $991.99 Style: Modern, Minimalist",
+    "output": "Header: Unleash the Game\nCompany: FitPulse\nBody: A modern, minimalist electric bike from FitPulse for only $991.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Smartwatch Price: $859.99 Style: Dark, Edgy",
+    "output": "Header: Comfort That Lasts\nCompany: HomeHaven\nBody: A dark, edgy smartwatch from HomeHaven for only $859.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Blender Price: $1332.99 Style: Dark, Edgy",
+    "output": "Header: Cinema at Home\nCompany: SprintX\nBody: A dark, edgy blender from SprintX for only $1332.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Camera Price: $589.99 Style: Futuristic, Bold",
+    "output": "Header: Time, Smarter\nCompany: SprintX\nBody: A futuristic, bold camera from SprintX for only $589.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Sofa Price: $1163.99 Style: Dark, Edgy",
+    "output": "Header: Hear Every Detail\nCompany: HotBrew\nBody: A dark, edgy sofa from HotBrew for only $1163.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Bike Price: $243.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Comfort That Lasts\nCompany: BrewEase\nBody: A eco-friendly, adventurous electric bike from BrewEase for only $243.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1365.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: GreenRide\nBody: A dark, edgy headphones from GreenRide for only $1365.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Headphones Price: $1351.99 Style: Cozy, Modern",
+    "output": "Header: Ride the Future\nCompany: NovaTech\nBody: A cozy, modern headphones from NovaTech for only $1351.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $266.99 Style: Dark, Edgy",
+    "output": "Header: Step Into Comfort\nCompany: VisionMax\nBody: A dark, edgy electric bike from VisionMax for only $266.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1337.99 Style: Sleek, Professional",
+    "output": "Header: Capture Life\nCompany: HotBrew\nBody: A sleek, professional fitness tracker from HotBrew for only $1337.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Headphones Price: $446.99 Style: Cozy, Modern",
+    "output": "Header: Capture Life\nCompany: HotBrew\nBody: A cozy, modern headphones from HotBrew for only $446.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Headphones Price: $387.99 Style: Colorful, Fun",
+    "output": "Header: Comfort That Lasts\nCompany: SoundSphere\nBody: A colorful, fun headphones from SoundSphere for only $387.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1265.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Cinema at Home\nCompany: ElectroLux\nBody: A eco-friendly, adventurous electric kettle from ElectroLux for only $1265.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1359.99 Style: Colorful, Fun",
+    "output": "Header: Hear Every Detail\nCompany: GreenRide\nBody: A colorful, fun fitness tracker from GreenRide for only $1359.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1121.99 Style: Colorful, Fun",
+    "output": "Header: Unleash the Game\nCompany: HyperCore\nBody: A colorful, fun electric kettle from HyperCore for only $1121.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $565.99 Style: Sleek, Professional",
+    "output": "Header: Cinema at Home\nCompany: NovaTech\nBody: A sleek, professional electric bike from NovaTech for only $565.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1242.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: HotBrew\nBody: A dark, edgy running shoes from HotBrew for only $1242.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Sofa Price: $632.99 Style: Sleek, Professional",
+    "output": "Header: Hear Every Detail\nCompany: ElectroLux\nBody: A sleek, professional sofa from ElectroLux for only $632.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $1244.99 Style: Futuristic, Bold",
+    "output": "Header: Blend in Style\nCompany: BrewEase\nBody: A futuristic, bold electric bike from BrewEase for only $1244.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Blender Price: $786.99 Style: Dark, Edgy",
+    "output": "Header: Cinema at Home\nCompany: SprintX\nBody: A dark, edgy blender from SprintX for only $786.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Camera Price: $1215.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: SprintX\nBody: A dark, edgy camera from SprintX for only $1215.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1455.99 Style: Dark, Edgy",
+    "output": "Header: Capture Life\nCompany: HomeHaven\nBody: A dark, edgy fitness tracker from HomeHaven for only $1455.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $568.99 Style: Sporty, Energetic",
+    "output": "Header: Unleash the Game\nCompany: ElectroLux\nBody: A sporty, energetic gaming laptop from ElectroLux for only $568.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $739.99 Style: Futuristic, Bold",
+    "output": "Header: Blend in Style\nCompany: HotBrew\nBody: A futuristic, bold electric bike from HotBrew for only $739.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $449.99 Style: Sporty, Energetic",
+    "output": "Header: Hear Every Detail\nCompany: HomeHaven\nBody: A sporty, energetic electric kettle from HomeHaven for only $449.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $883.99 Style: Futuristic, Bold",
+    "output": "Header: Unleash the Game\nCompany: BrewEase\nBody: A futuristic, bold electric bike from BrewEase for only $883.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1459.99 Style: Cozy, Modern",
+    "output": "Header: Comfort That Lasts\nCompany: SprintX\nBody: A cozy, modern running shoes from SprintX for only $1459.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Sofa Price: $1350.99 Style: Modern, Minimalist",
+    "output": "Header: Capture Life\nCompany: NovaTech\nBody: A modern, minimalist sofa from NovaTech for only $1350.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1391.99 Style: Sleek, Professional",
+    "output": "Header: Comfort That Lasts\nCompany: SoundSphere\nBody: A sleek, professional running shoes from SoundSphere for only $1391.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Smartphone Price: $699.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Power in Your Pocket\nCompany: HyperCore\nBody: A eco-friendly, adventurous smartphone from HyperCore for only $699.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $135.99 Style: Modern, Minimalist",
+    "output": "Header: Unleash the Game\nCompany: HyperCore\nBody: A modern, minimalist electric kettle from HyperCore for only $135.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $254.99 Style: Colorful, Fun",
+    "output": "Header: Step Into Comfort\nCompany: HomeHaven\nBody: A colorful, fun fitness tracker from HomeHaven for only $254.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $1354.99 Style: Dark, Edgy",
+    "output": "Header: Comfort That Lasts\nCompany: GreenRide\nBody: A dark, edgy electric bike from GreenRide for only $1354.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Smartphone Price: $1163.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Blend in Style\nCompany: HomeHaven\nBody: A eco-friendly, adventurous smartphone from HomeHaven for only $1163.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Blender Price: $1347.99 Style: Sporty, Energetic",
+    "output": "Header: Power in Your Pocket\nCompany: NovaTech\nBody: A sporty, energetic blender from NovaTech for only $1347.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Camera Price: $1263.99 Style: Sporty, Energetic",
+    "output": "Header: Step Into Comfort\nCompany: VisionMax\nBody: A sporty, energetic camera from VisionMax for only $1263.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $84.99 Style: Sporty, Energetic",
+    "output": "Header: Power in Your Pocket\nCompany: TechNova\nBody: A sporty, energetic coffee maker from TechNova for only $84.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $861.99 Style: Futuristic, Bold",
+    "output": "Header: Ride the Future\nCompany: SoundSphere\nBody: A futuristic, bold gaming laptop from SoundSphere for only $861.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Camera Price: $145.99 Style: Cozy, Modern",
+    "output": "Header: Brew Perfection\nCompany: HotBrew\nBody: A cozy, modern camera from HotBrew for only $145.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $849.99 Style: Cozy, Modern",
+    "output": "Header: Comfort That Lasts\nCompany: FitPulse\nBody: A cozy, modern smart tv from FitPulse for only $849.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Electric Bike Price: $1223.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: SoundSphere\nBody: A sleek, professional electric bike from SoundSphere for only $1223.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Blender Price: $1096.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Unleash the Game\nCompany: NovaTech\nBody: A eco-friendly, adventurous blender from NovaTech for only $1096.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $300.99 Style: Sporty, Energetic",
+    "output": "Header: Power in Your Pocket\nCompany: SoundSphere\nBody: A sporty, energetic electric kettle from SoundSphere for only $300.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Smartwatch Price: $1243.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: SprintX\nBody: A sleek, professional smartwatch from SprintX for only $1243.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $404.99 Style: Sleek, Professional",
+    "output": "Header: Time, Smarter\nCompany: HomeHaven\nBody: A sleek, professional coffee maker from HomeHaven for only $404.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Blender Price: $174.99 Style: Cozy, Modern",
+    "output": "Header: Brew Perfection\nCompany: TechNova\nBody: A cozy, modern blender from TechNova for only $174.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $798.99 Style: Modern, Minimalist",
+    "output": "Header: Power in Your Pocket\nCompany: TechNova\nBody: A modern, minimalist gaming laptop from TechNova for only $798.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $761.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: VisionMax\nBody: A dark, edgy coffee maker from VisionMax for only $761.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Blender Price: $211.99 Style: Sleek, Professional",
+    "output": "Header: Track Every Step\nCompany: FitPulse\nBody: A sleek, professional blender from FitPulse for only $211.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Camera Price: $715.99 Style: Dark, Edgy",
+    "output": "Header: Power in Your Pocket\nCompany: ElectroLux\nBody: A dark, edgy camera from ElectroLux for only $715.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smartphone Price: $613.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: TechNova\nBody: A modern, minimalist smartphone from TechNova for only $613.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $769.99 Style: Sporty, Energetic",
+    "output": "Header: Blend in Style\nCompany: HotBrew\nBody: A sporty, energetic electric kettle from HotBrew for only $769.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Camera Price: $557.99 Style: Sporty, Energetic",
+    "output": "Header: Unleash the Game\nCompany: SoundSphere\nBody: A sporty, energetic camera from SoundSphere for only $557.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Smartwatch Price: $466.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: HotBrew\nBody: A modern, minimalist smartwatch from HotBrew for only $466.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Headphones Price: $1345.99 Style: Cozy, Modern",
+    "output": "Header: Blend in Style\nCompany: ElectroLux\nBody: A cozy, modern headphones from ElectroLux for only $1345.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Blender Price: $450.99 Style: Modern, Minimalist",
+    "output": "Header: Ride the Future\nCompany: TechNova\nBody: A modern, minimalist blender from TechNova for only $450.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $215.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Blend in Style\nCompany: TechNova\nBody: A eco-friendly, adventurous fitness tracker from TechNova for only $215.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Blender Price: $1097.99 Style: Futuristic, Bold",
+    "output": "Header: Track Every Step\nCompany: SprintX\nBody: A futuristic, bold blender from SprintX for only $1097.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Blender Price: $1376.99 Style: Futuristic, Bold",
+    "output": "Header: Time, Smarter\nCompany: SoundSphere\nBody: A futuristic, bold blender from SoundSphere for only $1376.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Camera Price: $403.99 Style: Modern, Minimalist",
+    "output": "Header: Brew Perfection\nCompany: HomeHaven\nBody: A modern, minimalist camera from HomeHaven for only $403.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1232.99 Style: Sleek, Professional",
+    "output": "Header: Ride the Future\nCompany: NovaTech\nBody: A sleek, professional coffee maker from NovaTech for only $1232.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Blender Price: $220.99 Style: Cozy, Modern",
+    "output": "Header: Comfort That Lasts\nCompany: NovaTech\nBody: A cozy, modern blender from NovaTech for only $220.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $321.99 Style: Modern, Minimalist",
+    "output": "Header: Capture Life\nCompany: TechNova\nBody: A modern, minimalist gaming laptop from TechNova for only $321.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $127.99 Style: Sleek, Professional",
+    "output": "Header: Time, Smarter\nCompany: SoundSphere\nBody: A sleek, professional smart tv from SoundSphere for only $127.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $454.99 Style: Dark, Edgy",
+    "output": "Header: Time, Smarter\nCompany: TechNova\nBody: A dark, edgy electric kettle from TechNova for only $454.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $520.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: FitPulse\nBody: A dark, edgy fitness tracker from FitPulse for only $520.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Electric Bike Price: $254.99 Style: Sleek, Professional",
+    "output": "Header: Cinema at Home\nCompany: GreenRide\nBody: A sleek, professional electric bike from GreenRide for only $254.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Headphones Price: $475.99 Style: Cozy, Modern",
+    "output": "Header: Cinema at Home\nCompany: TechNova\nBody: A cozy, modern headphones from TechNova for only $475.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1217.99 Style: Modern, Minimalist",
+    "output": "Header: Track Every Step\nCompany: HyperCore\nBody: A modern, minimalist fitness tracker from HyperCore for only $1217.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1163.99 Style: Dark, Edgy",
+    "output": "Header: Hear Every Detail\nCompany: FitPulse\nBody: A dark, edgy fitness tracker from FitPulse for only $1163.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1168.99 Style: Colorful, Fun",
+    "output": "Header: Cinema at Home\nCompany: HotBrew\nBody: A colorful, fun coffee maker from HotBrew for only $1168.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Headphones Price: $584.99 Style: Cozy, Modern",
+    "output": "Header: Blend in Style\nCompany: SoundSphere\nBody: A cozy, modern headphones from SoundSphere for only $584.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Headphones Price: $172.99 Style: Modern, Minimalist",
+    "output": "Header: Ride the Future\nCompany: SprintX\nBody: A modern, minimalist headphones from SprintX for only $172.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $1374.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Track Every Step\nCompany: SprintX\nBody: A eco-friendly, adventurous smart tv from SprintX for only $1374.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smart TV Price: $1430.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Blend in Style\nCompany: GreenRide\nBody: A eco-friendly, adventurous smart tv from GreenRide for only $1430.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Blender Price: $305.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Power in Your Pocket\nCompany: NovaTech\nBody: A eco-friendly, adventurous blender from NovaTech for only $305.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Sofa Price: $850.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Power in Your Pocket\nCompany: TechNova\nBody: A eco-friendly, adventurous sofa from TechNova for only $850.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $1286.99 Style: Sporty, Energetic",
+    "output": "Header: Blend in Style\nCompany: SprintX\nBody: A sporty, energetic smartwatch from SprintX for only $1286.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $617.99 Style: Colorful, Fun",
+    "output": "Header: Blend in Style\nCompany: SprintX\nBody: A colorful, fun electric kettle from SprintX for only $617.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1057.99 Style: Dark, Edgy",
+    "output": "Header: Step Into Comfort\nCompany: BrewEase\nBody: A dark, edgy electric kettle from BrewEase for only $1057.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Sofa Price: $957.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: HyperCore\nBody: A cozy, modern sofa from HyperCore for only $957.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Camera Price: $153.99 Style: Sleek, Professional",
+    "output": "Header: Cinema at Home\nCompany: NovaTech\nBody: A sleek, professional camera from NovaTech for only $153.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Headphones Price: $468.99 Style: Colorful, Fun",
+    "output": "Header: Unleash the Game\nCompany: TechNova\nBody: A colorful, fun headphones from TechNova for only $468.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Smart TV Price: $1185.99 Style: Colorful, Fun",
+    "output": "Header: Comfort That Lasts\nCompany: FitPulse\nBody: A colorful, fun smart tv from FitPulse for only $1185.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Running Shoes Price: $1050.99 Style: Modern, Minimalist",
+    "output": "Header: Hear Every Detail\nCompany: SoundSphere\nBody: A modern, minimalist running shoes from SoundSphere for only $1050.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1175.99 Style: Dark, Edgy",
+    "output": "Header: Power in Your Pocket\nCompany: FitPulse\nBody: A dark, edgy fitness tracker from FitPulse for only $1175.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Sofa Price: $606.99 Style: Cozy, Modern",
+    "output": "Header: Blend in Style\nCompany: SoundSphere\nBody: A cozy, modern sofa from SoundSphere for only $606.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Headphones Price: $122.99 Style: Modern, Minimalist",
+    "output": "Header: Comfort That Lasts\nCompany: SoundSphere\nBody: A modern, minimalist headphones from SoundSphere for only $122.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Headphones Price: $1273.99 Style: Modern, Minimalist",
+    "output": "Header: Hear Every Detail\nCompany: BrewEase\nBody: A modern, minimalist headphones from BrewEase for only $1273.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $852.99 Style: Futuristic, Bold",
+    "output": "Header: Comfort That Lasts\nCompany: BrewEase\nBody: A futuristic, bold coffee maker from BrewEase for only $852.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $1054.99 Style: Colorful, Fun",
+    "output": "Header: Step Into Comfort\nCompany: ElectroLux\nBody: A colorful, fun coffee maker from ElectroLux for only $1054.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $956.99 Style: Modern, Minimalist",
+    "output": "Header: Track Every Step\nCompany: BrewEase\nBody: A modern, minimalist smart tv from BrewEase for only $956.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Headphones Price: $144.99 Style: Dark, Edgy",
+    "output": "Header: Track Every Step\nCompany: NovaTech\nBody: A dark, edgy headphones from NovaTech for only $144.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Headphones Price: $313.99 Style: Dark, Edgy",
+    "output": "Header: Time, Smarter\nCompany: GreenRide\nBody: A dark, edgy headphones from GreenRide for only $313.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $723.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Brew Perfection\nCompany: TechNova\nBody: A eco-friendly, adventurous fitness tracker from TechNova for only $723.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $74.99 Style: Cozy, Modern",
+    "output": "Header: Step Into Comfort\nCompany: NovaTech\nBody: A cozy, modern coffee maker from NovaTech for only $74.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smartphone Price: $708.99 Style: Colorful, Fun",
+    "output": "Header: Brew Perfection\nCompany: SoundSphere\nBody: A colorful, fun smartphone from SoundSphere for only $708.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Electric Bike Price: $413.99 Style: Colorful, Fun",
+    "output": "Header: Step Into Comfort\nCompany: HomeHaven\nBody: A colorful, fun electric bike from HomeHaven for only $413.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $88.99 Style: Modern, Minimalist",
+    "output": "Header: Step Into Comfort\nCompany: HomeHaven\nBody: A modern, minimalist fitness tracker from HomeHaven for only $88.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Headphones Price: $435.99 Style: Dark, Edgy",
+    "output": "Header: Ride the Future\nCompany: SoundSphere\nBody: A dark, edgy headphones from SoundSphere for only $435.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Camera Price: $998.99 Style: Sporty, Energetic",
+    "output": "Header: Track Every Step\nCompany: SoundSphere\nBody: A sporty, energetic camera from SoundSphere for only $998.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Smart TV Price: $670.99 Style: Sporty, Energetic",
+    "output": "Header: Time, Smarter\nCompany: FitPulse\nBody: A sporty, energetic smart tv from FitPulse for only $670.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Sofa Price: $1432.99 Style: Sporty, Energetic",
+    "output": "Header: Power in Your Pocket\nCompany: HomeHaven\nBody: A sporty, energetic sofa from HomeHaven for only $1432.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $1178.99 Style: Sporty, Energetic",
+    "output": "Header: Unleash the Game\nCompany: HomeHaven\nBody: A sporty, energetic fitness tracker from HomeHaven for only $1178.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Fitness Tracker Price: $399.99 Style: Sleek, Professional",
+    "output": "Header: Comfort That Lasts\nCompany: SoundSphere\nBody: A sleek, professional fitness tracker from SoundSphere for only $399.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $1351.99 Style: Sporty, Energetic",
+    "output": "Header: Time, Smarter\nCompany: SoundSphere\nBody: A sporty, energetic smartphone from SoundSphere for only $1351.99.\nCTA: Buy Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1174.99 Style: Modern, Minimalist",
+    "output": "Header: Hear Every Detail\nCompany: SprintX\nBody: A modern, minimalist electric kettle from SprintX for only $1174.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smartphone Price: $282.99 Style: Colorful, Fun",
+    "output": "Header: Hear Every Detail\nCompany: ElectroLux\nBody: A colorful, fun smartphone from ElectroLux for only $282.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $612.99 Style: Sporty, Energetic",
+    "output": "Header: Step Into Comfort\nCompany: HyperCore\nBody: A sporty, energetic electric kettle from HyperCore for only $612.99.\nCTA: Play Without Limits"
+  },
+  {
+    "input": "Product: Camera Price: $660.99 Style: Dark, Edgy",
+    "output": "Header: Capture Life\nCompany: SprintX\nBody: A dark, edgy camera from SprintX for only $660.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Smartphone Price: $234.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Ride the Future\nCompany: SoundSphere\nBody: A eco-friendly, adventurous smartphone from SoundSphere for only $234.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Sofa Price: $659.99 Style: Sporty, Energetic",
+    "output": "Header: Cinema at Home\nCompany: VisionMax\nBody: A sporty, energetic sofa from VisionMax for only $659.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Coffee Maker Price: $28.99 Style: Cozy, Modern",
+    "output": "Header: Comfort That Lasts\nCompany: VisionMax\nBody: A cozy, modern coffee maker from VisionMax for only $28.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Headphones Price: $412.99 Style: Cozy, Modern",
+    "output": "Header: Capture Life\nCompany: HomeHaven\nBody: A cozy, modern headphones from HomeHaven for only $412.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $303.99 Style: Cozy, Modern",
+    "output": "Header: Unleash the Game\nCompany: TechNova\nBody: A cozy, modern gaming laptop from TechNova for only $303.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Sofa Price: $1451.99 Style: Sporty, Energetic",
+    "output": "Header: Cinema at Home\nCompany: NovaTech\nBody: A sporty, energetic sofa from NovaTech for only $1451.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smartwatch Price: $741.99 Style: Dark, Edgy",
+    "output": "Header: Unleash the Game\nCompany: HyperCore\nBody: A dark, edgy smartwatch from HyperCore for only $741.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Smartwatch Price: $356.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Step Into Comfort\nCompany: GreenRide\nBody: A eco-friendly, adventurous smartwatch from GreenRide for only $356.99.\nCTA: Stream Now"
+  },
+  {
+    "input": "Product: Gaming Laptop Price: $1233.99 Style: Futuristic, Bold",
+    "output": "Header: Hear Every Detail\nCompany: SoundSphere\nBody: A futuristic, bold gaming laptop from SoundSphere for only $1233.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Blender Price: $413.99 Style: Colorful, Fun",
+    "output": "Header: Unleash the Game\nCompany: HyperCore\nBody: A colorful, fun blender from HyperCore for only $413.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Smart TV Price: $1460.99 Style: Futuristic, Bold",
+    "output": "Header: Capture Life\nCompany: VisionMax\nBody: A futuristic, bold smart tv from VisionMax for only $1460.99.\nCTA: Order Now"
+  },
+  {
+    "input": "Product: Headphones Price: $1055.99 Style: Futuristic, Bold",
+    "output": "Header: Brew Perfection\nCompany: ElectroLux\nBody: A futuristic, bold headphones from ElectroLux for only $1055.99.\nCTA: Get Yours"
+  },
+  {
+    "input": "Product: Sofa Price: $402.99 Style: Eco-Friendly, Adventurous",
+    "output": "Header: Step Into Comfort\nCompany: GreenRide\nBody: A eco-friendly, adventurous sofa from GreenRide for only $402.99.\nCTA: Listen Now"
+  },
+  {
+    "input": "Product: Smartphone Price: $549.99 Style: Sleek, Professional",
+    "output": "Header: Blend in Style\nCompany: HotBrew\nBody: A sleek, professional smartphone from HotBrew for only $549.99.\nCTA: Get Fit Today"
+  },
+  {
+    "input": "Product: Smartwatch Price: $458.99 Style: Modern, Minimalist",
+    "output": "Header: Brew Perfection\nCompany: NovaTech\nBody: A modern, minimalist smartwatch from NovaTech for only $458.99.\nCTA: Shop Now"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $208.99 Style: Modern, Minimalist",
+    "output": "Header: Power in Your Pocket\nCompany: ElectroLux\nBody: A modern, minimalist electric kettle from ElectroLux for only $208.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Electric Kettle Price: $1328.99 Style: Cozy, Modern",
+    "output": "Header: Hear Every Detail\nCompany: FitPulse\nBody: A cozy, modern electric kettle from FitPulse for only $1328.99.\nCTA: Relax Today"
+  },
+  {
+    "input": "Product: Running Shoes Price: $775.99 Style: Cozy, Modern",
+    "output": "Header: Blend in Style\nCompany: SoundSphere\nBody: A cozy, modern running shoes from SoundSphere for only $775.99.\nCTA: Start Riding"
+  },
+  {
+    "input": "Product: Headphones Price: $1277.99 Style: Dark, Edgy",
+    "output": "Header: Blend in Style\nCompany: HomeHaven\nBody: A dark, edgy headphones from HomeHaven for only $1277.99.\nCTA: Relax Today"
+  }
+]
