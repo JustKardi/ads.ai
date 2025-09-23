@@ -48,7 +48,7 @@ def generate_ad():
     return {"input": input_text, "output": output_text}
 
 # --- Generate dataset ---
-dataset_size = 500  # change to 1000+ if you want more
+dataset_size = 1500  # change to 1000+ if you want more
 dataset = [generate_ad() for _ in range(dataset_size)]
 
 # --- Save to JSON ---

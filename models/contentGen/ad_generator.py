@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 
 class TinyAdTransformer(nn.Module):
-    def __init__(self, vocab_size, d_model=256, nhead=4, num_layers=4, dim_feedforward=256):
+    def __init__(self, vocab_size, d_model=256, nhead=4, num_layers=16, dim_feedforward=256):
         super().__init__()
         self.embedding = nn.Embedding(vocab_size, d_model)
         self.pos_encoder = nn.Parameter(torch.zeros(1, 512, d_model))  # max len 512

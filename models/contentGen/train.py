@@ -59,7 +59,7 @@ def train():
     optimizer = torch.optim.Adam(model.parameters(), lr=1e-3)
 
     # Training loop
-    for epoch in range(70):  # adjust as needed
+    for epoch in range(100):  # adjust as needed
         for inputs, targets in dataloader:
             inputs = inputs.transpose(0,1)  # seq_len, batch
             targets = targets.transpose(0,1)
